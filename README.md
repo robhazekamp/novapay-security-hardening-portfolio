@@ -50,6 +50,6 @@ The skill: [harden-server-SKILL.md](harden-server-SKILL.md)
 - A procedure you run twice should be a skill: the second run saying "Nothing left to change" is the proof the hardening actually stuck.
 
 ---
-Robert Hazekamp
+Robert Hazekamp · https://www.linkedin.com/in/robhazekamp/ · https://medium.com/@roberthazekamp/five-security-gaps-five-approved-changes-zero-outages-hardening-a-payments-platform-with-ai-97ff01f76325
 
 Built hands-on during the AI Agents Bootcamp (The Cloud Bootcamp).
